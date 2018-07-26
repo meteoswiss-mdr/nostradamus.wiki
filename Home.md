@@ -1,4 +1,4 @@
-Welcome to the NOSTRADAMUS wiki!
+# Welcome to the NOSTRADAMUS wiki!
 
 NOSTRADAMUS is intended to nowcasting Thunderstorms and its hazards.
 The first module detects and retrieves rainrates from MSG SEVIRI observations.
